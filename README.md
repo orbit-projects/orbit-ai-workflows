@@ -20,11 +20,11 @@ no workflow behavior and should not be selected as an orchestration engine.
 
 ## Installation
 
-The package is not currently published to PyPI and targets Python 3.11 through 3.14. From the Orbit
-workspace root, install the local projects in editable mode:
+The development environment supports Python 3.11 through 3.14. This repository has no workflow
+runtime to install. To work on the package metadata or documentation, install its development extra:
 
 ```bash
-python -m pip install -e './orbit-ai-workflows[dev]'
+python -m pip install -e '.[dev]'
 ```
 
 ## Development
